@@ -1,0 +1,58 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-image: linear-gradient(90deg, #274774, aqua); /* Updated background */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    overflow: hidden;
+    margin: 0;
+}
+
+.search { 
+    position: relative;
+    height: 50px;
+    border-radius: 20px; 
+}
+
+.search .input { /* Targets the input field inside the search class */
+    background-color: white;
+    border-radius: 5px;
+    width: 50px;
+    height: 50px;
+    padding: 20px;
+    border: 0;
+    font-size: 25px;
+    transition: width 0.4s ease; 
+}
+
+.btn {
+    background-color: white;
+    border: 0;
+    border-radius: 5px;
+    padding: 5px;
+    cursor: pointer;
+    font-size: 25px;
+    position: absolute; /*Positions the button absolute with the search class*/
+    top: 0; /*Aligns the button to the top of the search class*/
+    left: 0; /*Aligns the button to the left of the search class*/
+    height: 50px; /* Matches the height of the input field */
+    width: 50px; /* Matches the width of the input field */
+    transition: transform 0.4s ease; 
+}
+
+.input:focus, btn:focus{ /* When the input field and the button is focused */
+     outline: none; /* Removes the default outline */
+}
+
+.search.active .input { /* When the search class has the active class */
+    width: 300px; /* Expands the width of the input field */
+}
+
+.search.active .btn { /* When the search class has the active class */
+    transform: translateX(250px); /* Moves the button to the right */
+}
